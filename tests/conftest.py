@@ -8,3 +8,4 @@ from pandas.core.generic import FilePath
 def csv_file() -> FilePath:
     """Фикстура для доступа к csv файлу для проверки"""
     return Path('.') / 'pgadmin.csv'
+#smth
